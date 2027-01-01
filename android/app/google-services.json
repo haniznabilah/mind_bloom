@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686563772308",
+    "project_id": "mindbloom-41e90",
+    "storage_bucket": "mindbloom-41e90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686563772308:android:e25e8ef3ac9337788af181",
+        "android_client_info": {
+          "package_name": "com.example.mind_bloom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2yldUJIA1l_qS9ZCzKPpAJJP56JACSHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
